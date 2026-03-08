@@ -1,0 +1,296 @@
+[{
+  "_id": {
+    "$oid": "69adbcd83789e070f191d3de"
+  },
+  "customer_id": {
+    "$oid": "69a232054d4dd7aa1572419a"
+  },
+  "status": "DELIVERED",
+  "created_at": {
+    "$date": "2026-03-01T10:00:00.000Z"
+  },
+  "updated_at": {
+    "$date": "2026-03-03T15:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": {
+        "$oid": "69adb9053789e070f191d3c4"
+      },
+      "product_name": "Pack Plantillas Financieras Excel",
+      "quantity": 1,
+      "unit_price": 79000
+    },
+    {
+      "product_id": {
+        "$oid": "69adb93e3789e070f191d3c8"
+      },
+      "product_name": "Kit Presentaciones PowerPoint Corporativas",
+      "quantity": 2,
+      "unit_price": 55000
+    }
+  ],
+  "total_amount": 189000,
+  "fulfillment": {
+    "status": "DONE",
+    "assigned_to": "operador_01",
+    "updated_at": {
+      "$date": "2026-03-03T15:00:00.000Z"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "69adbcf13789e070f191d3e0"
+  },
+  "customer_id": {
+    "$oid": "69a233ec4d4dd7aa1572419b"
+  },
+  "status": "PAID",
+  "created_at": {
+    "$date": "2026-03-05T09:00:00.000Z"
+  },
+  "updated_at": {
+    "$date": "2026-03-05T09:45:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": {
+        "$oid": "69adb9523789e070f191d3ca"
+      },
+      "product_name": "Sesión Mentoría Estratégica 1h",
+      "quantity": 1,
+      "unit_price": 180000
+    },
+    {
+      "product_id": {
+        "$oid": "69adb9cd3789e070f191d3d6"
+      },
+      "product_name": "Curso Marketing Digital para PYMEs",
+      "quantity": 1,
+      "unit_price": 120000
+    }
+  ],
+  "total_amount": 300000,
+  "fulfillment": {
+    "status": "PENDING",
+    "assigned_to": null,
+    "updated_at": {
+      "$date": "2026-03-05T09:00:00.000Z"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "69adbd063789e070f191d3e2"
+  },
+  "customer_id": {
+    "$oid": "69a234214d4dd7aa1572419c"
+  },
+  "status": "IN_PROGRESS",
+  "created_at": {
+    "$date": "2026-03-10T11:00:00.000Z"
+  },
+  "updated_at": {
+    "$date": "2026-03-11T08:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": {
+        "$oid": "69adb97d3789e070f191d3ce"
+      },
+      "product_name": "Auditoría Financiera Básica",
+      "quantity": 1,
+      "unit_price": 850000
+    }
+  ],
+  "total_amount": 850000,
+  "fulfillment": {
+    "status": "ASSIGNED",
+    "assigned_to": "auditor_02",
+    "updated_at": {
+      "$date": "2026-03-11T08:00:00.000Z"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "69adbd1d3789e070f191d3e4"
+  },
+  "customer_id": {
+    "$oid": "69a234c44d4dd7aa1572419d"
+  },
+  "status": "CANCELED",
+  "created_at": {
+    "$date": "2026-03-12T14:00:00.000Z"
+  },
+  "updated_at": {
+    "$date": "2026-03-12T16:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": {
+        "$oid": "69adb9683789e070f191d3cc"
+      },
+      "product_name": "Programa Mentoría Mensual",
+      "quantity": 1,
+      "unit_price": 590000
+    }
+  ],
+  "total_amount": 590000,
+  "fulfillment": {
+    "status": "FAILED",
+    "assigned_to": null,
+    "updated_at": {
+      "$date": "2026-03-12T16:00:00.000Z"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "69adbd373789e070f191d3e6"
+  },
+  "customer_id": {
+    "$oid": "69a2356b4d4dd7aa1572419e"
+  },
+  "status": "PAID",
+  "created_at": {
+    "$date": "2026-03-01T10:00:00.000Z"
+  },
+  "updated_at": {
+    "$date": "2026-03-01T10:30:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": {
+        "$oid": "69adb9a33789e070f191d3d2"
+      },
+      "product_name": "Soporte Técnico Express 30min",
+      "quantity": 3,
+      "unit_price": 45000
+    },
+    {
+      "product_id": {
+        "$oid": "69adb9053789e070f191d3c4"
+      },
+      "product_name": "Pack Plantillas Financieras Excel",
+      "quantity": 1,
+      "unit_price": 79000
+    }
+  ],
+  "total_amount": 214000,
+  "fulfillment": {
+    "status": "PENDING",
+    "assigned_to": null,
+    "updated_at": {
+      "$date": "2026-03-01T10:00:00.000Z"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "69adbd4c3789e070f191d3e8"
+  },
+  "customer_id": {
+    "$oid": "69a233ec4d4dd7aa1572419b"
+  },
+  "status": "DELIVERED",
+  "created_at": {
+    "$date": "2026-03-05T08:00:00.000Z"
+  },
+  "updated_at": {
+    "$date": "2026-03-08T12:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": {
+        "$oid": "69adb9e03789e070f191d3d8"
+      },
+      "product_name": "Bootcamp Finanzas Empresariales",
+      "quantity": 1,
+      "unit_price": 450000
+    },
+    {
+      "product_id": {
+        "$oid": "69adb9cd3789e070f191d3d6"
+      },
+      "product_name": "Curso Marketing Digital para PYMEs",
+      "quantity": 1,
+      "unit_price": 120000
+    }
+  ],
+  "total_amount": 570000,
+  "fulfillment": {
+    "status": "DONE",
+    "assigned_to": "operador_03",
+    "updated_at": {
+      "$date": "2026-03-08T12:00:00.000Z"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "69adbd703789e070f191d3ea"
+  },
+  "customer_id": {
+    "$oid": "69a233ec4d4dd7aa1572419b"
+  },
+  "status": "REFUNDED",
+  "created_at": {
+    "$date": "2026-03-10T09:00:00.000Z"
+  },
+  "updated_at": {
+    "$date": "2026-03-12T10:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": {
+        "$oid": "69adb9913789e070f191d3d0"
+      },
+      "product_name": "Auditoría de Procesos TI",
+      "quantity": 1,
+      "unit_price": 1200000
+    }
+  ],
+  "total_amount": 1200000,
+  "fulfillment": {
+    "status": "FAILED",
+    "assigned_to": "auditor_01",
+    "updated_at": {
+      "$date": "2024-07-11T15:00:00.000Z"
+    }
+  }
+},
+{
+  "_id": {
+    "$oid": "69adbd8a3789e070f191d3ec"
+  },
+  "customer_id": {
+    "$oid": "69a234c44d4dd7aa1572419d"
+  },
+  "status": "CREATED",
+  "created_at": {
+    "$date": "2026-03-01T15:00:00.000Z"
+  },
+  "updated_at": {
+    "$date": "2026-03-01T15:00:00.000Z"
+  },
+  "items": [
+    {
+      "product_id": {
+        "$oid": "69adb9b93789e070f191d3d4"
+      },
+      "product_name": "Pack Soporte Técnico Mensual",
+      "quantity": 1,
+      "unit_price": 320000
+    }
+  ],
+  "total_amount": 320000,
+  "fulfillment": {
+    "status": "PENDING",
+    "assigned_to": null,
+    "updated_at": {
+      "$date": "2026-03-01T15:00:00.000Z"
+    }
+  }
+}]

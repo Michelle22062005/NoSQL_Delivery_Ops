@@ -1,0 +1,196 @@
+[{
+  "_id": {
+    "$oid": "69adc14c3789e070f191d407"
+  },
+  "order_id": {
+    "$oid": "69adbcd83789e070f191d3de"
+  },
+  "from_status": null,
+  "to_status": "CREATED",
+  "changed_at": {
+    "$date": "2026-03-01T10:00:00.000Z"
+  },
+  "changed_by": "system"
+},
+{
+  "_id": {
+    "$oid": "69adc15c3789e070f191d409"
+  },
+  "order_id": {
+    "$oid": "69adbcf13789e070f191d3e0"
+  },
+  "from_status": "CREATED",
+  "to_status": "PAID",
+  "changed_at": {
+    "$date": "2026-03-01T10:06:00.000Z"
+  },
+  "changed_by": "system"
+},
+{
+  "_id": {
+    "$oid": "69adc16d3789e070f191d40b"
+  },
+  "order_id": {
+    "$oid": "69adbd063789e070f191d3e2"
+  },
+  "from_status": "PAID",
+  "to_status": "IN_PROGRESS",
+  "changed_at": {
+    "$date": "2026-03-02T09:00:00.000Z"
+  },
+  "changed_by": "operador_01"
+},
+{
+  "_id": {
+    "$oid": "69adc1a23789e070f191d40e"
+  },
+  "order_id": {
+    "$oid": "69adbd373789e070f191d3e6"
+  },
+  "from_status": "IN_PROGRESS",
+  "to_status": "DELIVERED",
+  "changed_at": {
+    "$date": "2026-03-03T15:00:00.000Z"
+  },
+  "changed_by": "operador_01"
+},
+{
+  "_id": {
+    "$oid": "69adc1b83789e070f191d410"
+  },
+  "order_id": {
+    "$oid": "69adbd373789e070f191d3e6"
+  },
+  "from_status": null,
+  "to_status": "CREATED",
+  "changed_at": {
+    "$date": "2026-03-05T09:00:00.000Z"
+  },
+  "changed_by": "system"
+},
+{
+  "_id": {
+    "$oid": "69adc1d63789e070f191d412"
+  },
+  "order_id": {
+    "$oid": "69adbd4c3789e070f191d3e8"
+  },
+  "from_status": "CREATED",
+  "to_status": "PAID",
+  "changed_at": {
+    "$date": "2026-03-05T09:45:00.000Z"
+  },
+  "changed_by": "system"
+},
+{
+  "_id": {
+    "$oid": "69adc1ea3789e070f191d414"
+  },
+  "order_id": {
+    "$oid": "69adbd703789e070f191d3ea"
+  },
+  "from_status": null,
+  "to_status": "CREATED",
+  "changed_at": {
+    "$date": "2026-03-10T11:00:00.000Z"
+  },
+  "changed_by": "system"
+},
+{
+  "_id": {
+    "$oid": "69adc1ff3789e070f191d416"
+  },
+  "order_id": {
+    "$oid": "69adbd8a3789e070f191d3ec"
+  },
+  "from_status": "CREATED",
+  "to_status": "PAID",
+  "changed_at": {
+    "$date": "2026-03-10T11:15:00.000Z"
+  },
+  "changed_by": "system"
+},
+{
+  "_id": {
+    "$oid": "69adc2113789e070f191d418"
+  },
+  "order_id": {
+    "$oid": "69adbd8a3789e070f191d3ec"
+  },
+  "from_status": "PAID",
+  "to_status": "IN_PROGRESS",
+  "changed_at": {
+    "$date": "2026-03-11T08:00:00.000Z"
+  },
+  "changed_by": "auditor_02"
+},
+{
+  "_id": {
+    "$oid": "69adc2243789e070f191d41a"
+  },
+  "order_id": {
+    "$oid": "69adbd703789e070f191d3ea"
+  },
+  "from_status": null,
+  "to_status": "CREATED",
+  "changed_at": {
+    "$date": "2026-03-12T14:00:00.000Z"
+  },
+  "changed_by": "system"
+},
+{
+  "_id": {
+    "$oid": "69adc2363789e070f191d41c"
+  },
+  "order_id": {
+    "$oid": "69adbd8a3789e070f191d3ec"
+  },
+  "from_status": "CREATED",
+  "to_status": "CANCELED",
+  "changed_at": {
+    "$date": "2026-03-12T16:00:00.000Z"
+  },
+  "changed_by": "customer_support"
+},
+{
+  "_id": {
+    "$oid": "69adc24d3789e070f191d41e"
+  },
+  "order_id": {
+    "$oid": "69a233ec4d4dd7aa1572419b"
+  },
+  "from_status": null,
+  "to_status": "CREATED",
+  "changed_at": {
+    "$date": "2026-03-10T09:00:00.000Z"
+  },
+  "changed_by": "system"
+},
+{
+  "_id": {
+    "$oid": "69adc25d3789e070f191d420"
+  },
+  "order_id": {
+    "$oid": "69adbd373789e070f191d3e6"
+  },
+  "from_status": "CREATED",
+  "to_status": "PAID",
+  "changed_at": {
+    "$date": "2026-03-10T09:10:00.000Z"
+  },
+  "changed_by": "system"
+},
+{
+  "_id": {
+    "$oid": "69adc2763789e070f191d422"
+  },
+  "order_id": {
+    "$oid": "69adbd373789e070f191d3e6"
+  },
+  "from_status": "PAID",
+  "to_status": "REFUNDED",
+  "changed_at": {
+    "$date": "2026-03-12T10:00:00.000Z"
+  },
+  "changed_by": "customer_support"
+}]

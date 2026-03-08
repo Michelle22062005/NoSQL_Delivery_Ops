@@ -1,0 +1,196 @@
+[{
+  "_id": {
+    "$oid": "69adbec43789e070f191d3f0"
+  },
+  "order_id": {
+    "$oid": "69adbcd83789e070f191d3de"
+  },
+  "status": "APPROVED",
+  "amount": 189000,
+  "currency": "COP",
+  "method": "credit_card",
+  "gateway": "PayU",
+  "attempt": 1,
+  "created_at": {
+    "$date": "2026-03-01T10:05:00.000Z"
+  },
+  "approved_at": {
+    "$date": "2026-03-01T10:06:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adbed63789e070f191d3f2"
+  },
+  "order_id": {
+    "$oid": "69adbcf13789e070f191d3e0"
+  },
+  "status": "FAILED",
+  "amount": 300000,
+  "currency": "COP",
+  "method": "credit_card",
+  "gateway": "PayU",
+  "attempt": 1,
+  "error_code": "INSUFFICIENT_FUNDS",
+  "created_at": {
+    "$date": "2026-03-05T09:10:00.000Z"
+  },
+  "approved_at": null
+},
+{
+  "_id": {
+    "$oid": "69adbf4f3789e070f191d3f4"
+  },
+  "order_id": {
+    "$oid": "69adbd063789e070f191d3e2"
+  },
+  "status": "FAILED",
+  "amount": 300000,
+  "currency": "COP",
+  "method": "debit_card",
+  "gateway": "PayU",
+  "attempt": 2,
+  "error_code": "CARD_DECLINED",
+  "created_at": {
+    "$date": "2026-03-05T09:20:00.000Z"
+  },
+  "approved_at": null
+},
+{
+  "_id": {
+    "$oid": "69adbf613789e070f191d3f6"
+  },
+  "order_id": {
+    "$oid": "69a234c44d4dd7aa1572419d"
+  },
+  "status": "APPROVED",
+  "amount": 300000,
+  "currency": "COP",
+  "method": "bank_transfer",
+  "gateway": "PSE",
+  "attempt": 3,
+  "created_at": {
+    "$date": "2026-03-05T09:40:00.000Z"
+  },
+  "approved_at": {
+    "$date": "2026-03-05T09:45:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adbf743789e070f191d3f8"
+  },
+  "order_id": {
+    "$oid": "69a2356b4d4dd7aa1572419e"
+  },
+  "status": "APPROVED",
+  "amount": 850000,
+  "currency": "COP",
+  "method": "bank_transfer",
+  "gateway": "PSE",
+  "attempt": 1,
+  "created_at": {
+    "$date": "2026-03-10T11:10:00.000Z"
+  },
+  "approved_at": {
+    "$date": "2026-03-10T11:15:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adbf8f3789e070f191d3fa"
+  },
+  "order_id": {
+    "$oid": "69adbd8a3789e070f191d3ec"
+  },
+  "status": "FAILED",
+  "amount": 590000,
+  "currency": "COP",
+  "method": "credit_card",
+  "gateway": "PayU",
+  "attempt": 1,
+  "error_code": "TIMEOUT",
+  "created_at": {
+    "$date": "2026-03-12T14:10:00.000Z"
+  },
+  "approved_at": null
+},
+{
+  "_id": {
+    "$oid": "69adbfa73789e070f191d3fc"
+  },
+  "order_id": {
+    "$oid": "69adbd703789e070f191d3ea"
+  },
+  "status": "FAILED",
+  "amount": 214000,
+  "currency": "COP",
+  "method": "credit_card",
+  "gateway": "PayU",
+  "attempt": 1,
+  "error_code": "INSUFFICIENT_FUNDS",
+  "created_at": {
+    "$date": "2026-03-01T10:05:00.000Z"
+  },
+  "approved_at": null
+},
+{
+  "_id": {
+    "$oid": "69adbfbc3789e070f191d3fe"
+  },
+  "order_id": {
+    "$oid": "69adbd4c3789e070f191d3e8"
+  },
+  "status": "APPROVED",
+  "amount": 214000,
+  "currency": "COP",
+  "method": "nequi",
+  "gateway": "Nequi",
+  "attempt": 2,
+  "created_at": {
+    "$date": "2026-03-01T10:25:00.000Z"
+  },
+  "approved_at": {
+    "$date": "2026-03-01T10:30:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adbfce3789e070f191d400"
+  },
+  "order_id": {
+    "$oid": "69adbd373789e070f191d3e6"
+  },
+  "status": "APPROVED",
+  "amount": 570000,
+  "currency": "COP",
+  "method": "credit_card",
+  "gateway": "PayU",
+  "attempt": 1,
+  "created_at": {
+    "$date": "2026-03-05T08:10:00.000Z"
+  },
+  "approved_at": {
+    "$date": "2026-03-05T08:12:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adbfe13789e070f191d402"
+  },
+  "order_id": {
+    "$oid": "69adbd1d3789e070f191d3e4"
+  },
+  "status": "APPROVED",
+  "amount": 1200000,
+  "currency": "COP",
+  "method": "bank_transfer",
+  "gateway": "PSE",
+  "attempt": 1,
+  "created_at": {
+    "$date": "2026-03-10T09:05:00.000Z"
+  },
+  "approved_at": {
+    "$date": "2026-03-10T09:10:00.000Z"
+  }
+}]

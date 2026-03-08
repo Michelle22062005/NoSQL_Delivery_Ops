@@ -1,0 +1,45 @@
+[{
+  "_id": {
+    "$oid": "69a21deb4d4dd7aa15724198"
+  }
+},
+{
+  "_id": {
+    "$oid": "69a232054d4dd7aa1572419a"
+  },
+  "fullname": "Pepito Perez",
+  "email": "pepito@gmail.com",
+  "phone": 3125425102
+},
+{
+  "_id": {
+    "$oid": "69a233ec4d4dd7aa1572419b"
+  },
+  "fullname": "Maria Lopez Dummy",
+  "email": "maria.lopez456@fakeemail.com",
+  "phone": 3185425425
+},
+{
+  "_id": {
+    "$oid": "69a234214d4dd7aa1572419c"
+  },
+  "fullname": "Carlos Ramirez Sample",
+  "email": "carlos.sample789@mailinator.com",
+  "phone": 3145289654
+},
+{
+  "_id": {
+    "$oid": "69a234c44d4dd7aa1572419d"
+  },
+  "fullname": "Ana Torres Random",
+  "email": "'ana.random001@demo.com",
+  "phone": 3184748748
+},
+{
+  "_id": {
+    "$oid": "69a2356b4d4dd7aa1572419e"
+  },
+  "fullname": "'Luis Gomez Trash",
+  "email": "'luis.trash999@tempmail.com",
+  "phone": 3197452125
+}]

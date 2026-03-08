@@ -1,0 +1,200 @@
+[{
+  "_id": {
+    "$oid": "69adb9053789e070f191d3c4"
+  },
+  "name": "Pack Plantillas Financieras Excel",
+  "description": "Colección de 20 plantillas Excel para gestión financiera empresarial: flujo de caja, P&G, balances y más.",
+  "price": 79000,
+  "currency": "COP",
+  "seller_id": {
+    "$oid": "69adb7083789e070f191d3bb"
+  },
+  "category_id": {
+    "$oid": "69adaee23789e070f191d3b0"
+  },
+  "is_active": true,
+  "stock": 999,
+  "created_at": {
+    "$date": "2026-03-10T08:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adb93e3789e070f191d3c8"
+  },
+  "name": "Kit Presentaciones PowerPoint Corporativas",
+  "description": "50 slides profesionales para presentaciones corporativas, incluye paletas de color y tipografías.",
+  "price": 55000,
+  "currency": "COP",
+  "seller_id": {
+    "$oid": "69adb7223789e070f191d3bd"
+  },
+  "category_id": {
+    "$oid": "69adae813789e070f191d3a8"
+  },
+  "is_active": true,
+  "stock": 999,
+  "created_at": {
+    "$date": "2026-03-15T08:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adb9523789e070f191d3ca"
+  },
+  "name": "Sesión Mentoría Estratégica 1h",
+  "description": "Sesión de 1 hora con experto en estrategia digital. Diagnóstico de negocio y plan de acción personalizado.",
+  "price": 180000,
+  "currency": "COP",
+  "seller_id": {
+    "$oid": "69adb73b3789e070f191d3bf"
+  },
+  "category_id": {
+    "$oid": "69adaea53789e070f191d3aa"
+  },
+  "is_active": true,
+  "stock": 20,
+  "created_at": {
+    "$date": "2026-03-01T08:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adb9683789e070f191d3cc"
+  },
+  "name": "Programa Mentoría Mensual",
+  "description": "4 sesiones mensuales de mentoría, acceso a comunidad privada y recursos exclusivos.",
+  "price": 590000,
+  "currency": "COP",
+  "seller_id": {
+    "$oid": "69adb73b3789e070f191d3bf"
+  },
+  "category_id": {
+    "$oid": "69adaea53789e070f191d3aa"
+  },
+  "is_active": true,
+  "stock": 10,
+  "created_at": {
+    "$date": "2026-03-10T08:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adb97d3789e070f191d3ce"
+  },
+  "name": "Auditoría Financiera Básica",
+  "description": "Revisión de estados financieros de los últimos 12 meses con informe ejecutivo y recomendaciones.",
+  "price": 850000,
+  "currency": "COP",
+  "seller_id": {
+    "$oid": "69adb7223789e070f191d3bd"
+  },
+  "category_id": {
+    "$oid": "69adaecc3789e070f191d3ae"
+  },
+  "is_active": true,
+  "stock": 5,
+  "created_at": {
+    "$date": "2026-03-20T08:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adb9913789e070f191d3d0"
+  },
+  "name": "Auditoría de Procesos TI",
+  "description": "Diagnóstico completo de infraestructura tecnológica, seguridad y eficiencia operativa.",
+  "price": 1200000,
+  "currency": "COP",
+  "seller_id": {
+    "$oid": "69adb7083789e070f191d3bb"
+  },
+  "category_id": {
+    "$oid": "69adaee23789e070f191d3b0"
+  },
+  "is_active": true,
+  "stock": 3,
+  "created_at": {
+    "$date": "2026-03-01T08:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adb9a33789e070f191d3d2"
+  },
+  "name": "Soporte Técnico Express 30min",
+  "description": "Sesión de soporte técnico urgente de 30 minutos para resolución rápida de problemas.",
+  "price": 45000,
+  "currency": "COP",
+  "seller_id": {
+    "$oid": "69adb7083789e070f191d3bb"
+  },
+  "category_id": {
+    "$oid": "69adaecc3789e070f191d3ae"
+  },
+  "is_active": true,
+  "stock": 50,
+  "created_at": {
+    "$date": "2026-03-10T08:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adb9b93789e070f191d3d4"
+  },
+  "name": "Pack Soporte Técnico Mensual",
+  "description": "10 horas de soporte técnico mensual para empresas, incluye mantenimiento preventivo.",
+  "price": 320000,
+  "currency": "COP",
+  "seller_id": {
+    "$oid": "69adb7223789e070f191d3bd"
+  },
+  "category_id": {
+    "$oid": "69adaeb83789e070f191d3ac"
+  },
+  "is_active": true,
+  "stock": 15,
+  "created_at": {
+    "$date": "2026-03-15T08:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adb9cd3789e070f191d3d6"
+  },
+  "name": "Curso Marketing Digital para PYMEs",
+  "description": "Curso grabado de 8 horas: estrategia digital, redes sociales, SEO y email marketing.",
+  "price": 120000,
+  "currency": "COP",
+  "seller_id": {
+    "$oid": "69adb7223789e070f191d3bd"
+  },
+  "category_id": {
+    "$oid": "69adaea53789e070f191d3aa"
+  },
+  "is_active": true,
+  "stock": 999,
+  "created_at": {
+    "$date": "2026-03-01T08:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adb9e03789e070f191d3d8"
+  },
+  "name": "Bootcamp Finanzas Empresariales",
+  "description": "Programa intensivo de 3 semanas: contabilidad básica, análisis financiero y toma de decisiones.",
+  "price": 450000,
+  "currency": "COP",
+  "seller_id": {
+    "$oid": "69adb73b3789e070f191d3bf"
+  },
+  "category_id": {
+    "$oid": "69adae813789e070f191d3a8"
+  },
+  "is_active": true,
+  "stock": 30,
+  "created_at": {
+    "$date": "2026-03-15T08:00:00.000Z"
+  }
+}]

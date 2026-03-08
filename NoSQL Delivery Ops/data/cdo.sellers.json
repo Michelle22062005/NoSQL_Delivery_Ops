@@ -1,0 +1,42 @@
+[{
+  "_id": {
+    "$oid": "69adb7083789e070f191d3bb"
+  },
+  "name": "TechSolutions SAS",
+  "email": "ventas@techsolutions.co",
+  "phone": "+57 601 111 2222",
+  "description": "Empresa especializada en plantillas digitales y herramientas de productividad.",
+  "rating": 4.8,
+  "is_active": true,
+  "created_at": {
+    "$date": "2023-06-01T08:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adb7223789e070f191d3bd"
+  },
+  "name": "ConsultPro Digital",
+  "email": "info@consultpro.co",
+  "phone": "+57 604 333 4444",
+  "description": "Consultoría y mentoría en transformación digital para PYMEs.",
+  "rating": 4.5,
+  "is_active": true,
+  "created_at": {
+    "$date": "2023-08-15T10:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69adb73b3789e070f191d3bf"
+  },
+  "name": "AuditaExpert",
+  "email": "soporte@auditaexpert.co",
+  "phone": "+57 605 555 6666",
+  "description": "Servicios de auditoría financiera y técnica para startups y empresas en crecimiento.",
+  "rating": 4.7,
+  "is_active": true,
+  "created_at": {
+    "$date": "2023-10-01T09:00:00.000Z"
+  }
+}]

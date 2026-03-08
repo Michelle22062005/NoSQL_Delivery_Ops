@@ -1,0 +1,45 @@
+[{
+  "_id": {
+    "$oid": "69adae813789e070f191d3a8"
+  },
+  "name": "Plantillas Digitales",
+  "slug": "plantillas-digitales",
+  "description": "Plantillas para presentaciones, hojas de cálculo, y documentos profesionales.",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "69adaea53789e070f191d3aa"
+  },
+  "name": "Mentoría",
+  "slug": "mentoria",
+  "description": "Sesiones de acompañamiento y orientación profesional personalizada.",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "69adaeb83789e070f191d3ac"
+  },
+  "name": "Auditoría",
+  "slug": "auditoria",
+  "description": "Servicios de revisión, análisis y diagnóstico de procesos empresariales.",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "69adaecc3789e070f191d3ae"
+  },
+  "name": "Soporte Técnico",
+  "slug": "soporte-tecnico",
+  "description": "Asistencia técnica especializada para software y sistemas.",
+  "is_active": true
+},
+{
+  "_id": {
+    "$oid": "69adaee23789e070f191d3b0"
+  },
+  "name": "Cursos Online",
+  "slug": "cursos-online",
+  "description": "Cursos grabados y en vivo para desarrollo de habilidades digitales.",
+  "is_active": true
+}]
